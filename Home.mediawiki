@@ -1,0 +1,22 @@
+=== Supported alarms ===
+
+As of date the alarms supported are:
+
+{|
+|'''Alarm Type'''
+|'''IP Module'''
+|'''Support'''
+|-
+|MG5050 V4
+|IP150
+|Fully supported using the MG5050 mappings
+|-
+|SP6000
+|IP150
+|Supported using the MG5050 mappings
+|-
+|SP65
+|?
+|Supported 
+|}
+
