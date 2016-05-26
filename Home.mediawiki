@@ -1,6 +1,6 @@
 === Supported alarms ===
 
-As of date the alarms supported are:
+As of date the alarm type's support are:
 
 {|
 |'''Alarm Type'''
@@ -18,5 +18,9 @@ As of date the alarms supported are:
 |SP65
 |?
 |Supported 
+|-
+|EVO Series
+|any
+|Detecting label names not supported, events TBC
 |}
 
